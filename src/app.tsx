@@ -16,6 +16,8 @@ import NotFoundContent from './pages/exception/404';
 import type { IInitialState } from './services/base/typing';
 import './styles/global.less';
 import { currentRole } from './utils/ip';
+import type { ModelType } from '@/models';
+export type IModel = ModelType;
 
 /**  loading */
 export const initialStateConfig = {

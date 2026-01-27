@@ -42,6 +42,18 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/products',
+		name: 'Products',
+		icon: 'AppstoreOutlined',
+		component: './Products',
+	},
+	{
+		path: '/orders',
+		name: 'Orders',
+		icon: 'ShoppingCartOutlined',
+		component: './Orders',
+	},
 
 	// DANH MUC HE THONG
 	// {
