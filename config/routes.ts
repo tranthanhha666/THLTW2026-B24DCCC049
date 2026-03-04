@@ -43,6 +43,18 @@
 		component: './TodoList',
 	},
 	{
+		path: '/guess-number',
+		name: 'Guess number',
+		icon: 'QuestionCircleOutlined',
+		component: './Game/GuessNumber',
+	},
+	{
+		path: '/study-tracker',
+		name: 'Học tập',
+		icon: 'BookOutlined',
+		component: './StudyTracker',
+	},
+	{
 		path: '/products',
 		name: 'Products',
 		icon: 'AppstoreOutlined',
