@@ -49,6 +49,40 @@
 		component: './Game/GuessNumber',
 	},
 	{
+		path: '/rps',
+		name: 'Oẳn Tù Tì',
+		icon: 'ScissorOutlined',
+		component: './Game/RockPaperScissors',
+	},
+	// question bank menu group
+	{
+		name: 'Ngân hàng câu hỏi',
+		path: '/question-bank',
+		icon: 'BookOutlined',
+		routes: [
+			{
+				path: '/question-bank/knowledge',
+				name: 'Khối kiến thức',
+				component: './QuestionBank/KnowledgeBlocks',
+			},
+			{
+				path: '/question-bank/subjects',
+				name: 'Môn học',
+				component: './QuestionBank/Subjects',
+			},
+			{
+				path: '/question-bank/questions',
+				name: 'Câu hỏi',
+				component: './QuestionBank/Questions',
+			},
+			{
+				path: '/question-bank/exams',
+				name: 'Đề thi',
+				component: './QuestionBank/Exams',
+			},
+		],
+	},
+	{
 		path: '/study-tracker',
 		name: 'Học tập',
 		icon: 'BookOutlined',

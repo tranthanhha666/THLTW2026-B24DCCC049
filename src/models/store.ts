@@ -1,6 +1,14 @@
 import { useState, useEffect } from 'react';
 import { getStorage, setStorage } from '@/utils/storage';
-import { Product, Order } from '@/types';
+import {
+  Product,
+  Order,
+  KnowledgeBlock,
+  Subject,
+  Question,
+  ExamStructure,
+  Exam,
+} from '@/types';
 
 const initProducts: Product[] = [
   { id: 1, name: 'Laptop Dell XPS 13', category: 'Laptop', price: 25_000_000, quantity: 15 },
@@ -13,6 +21,13 @@ const initProducts: Product[] = [
 
 const initOrders: Order[] = [];
 
+// question bank initial values
+const initKnowledgeBlocks: KnowledgeBlock[] = [];
+const initSubjects: Subject[] = [];
+const initQuestions: Question[] = [];
+const initExamStructures: ExamStructure[] = [];
+const initExams: Exam[] = [];
+
 export default function useStore() {
   const [products, setProducts] = useState<Product[]>(
     () => getStorage('products', initProducts)
@@ -22,13 +37,47 @@ export default function useStore() {
     () => getStorage('orders', initOrders)
   );
 
+  // question bank state
+  const [knowledgeBlocks, setKnowledgeBlocks] = useState<KnowledgeBlock[]>(
+    () => getStorage('knowledgeBlocks', initKnowledgeBlocks)
+  );
+  const [subjects, setSubjects] = useState<Subject[]>(
+    () => getStorage('subjects', initSubjects)
+  );
+  const [questions, setQuestions] = useState<Question[]>(
+    () => getStorage('questions', initQuestions)
+  );
+  const [examStructures, setExamStructures] = useState<ExamStructure[]>(
+    () => getStorage('examStructures', initExamStructures)
+  );
+  const [exams, setExams] = useState<Exam[]>(
+    () => getStorage('exams', initExams)
+  );
+
   useEffect(() => setStorage('products', products), [products]);
   useEffect(() => setStorage('orders', orders), [orders]);
+
+  // question bank effects
+  useEffect(() => setStorage('knowledgeBlocks', knowledgeBlocks), [knowledgeBlocks]);
+  useEffect(() => setStorage('subjects', subjects), [subjects]);
+  useEffect(() => setStorage('questions', questions), [questions]);
+  useEffect(() => setStorage('examStructures', examStructures), [examStructures]);
+  useEffect(() => setStorage('exams', exams), [exams]);
 
   return {
     products,
     setProducts,
     orders,
     setOrders,
+    knowledgeBlocks,
+    setKnowledgeBlocks,
+    subjects,
+    setSubjects,
+    questions,
+    setQuestions,
+    examStructures,
+    setExamStructures,
+    exams,
+    setExams,
   };
 }
