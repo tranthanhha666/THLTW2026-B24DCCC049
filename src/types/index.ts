@@ -74,3 +74,46 @@ export interface Exam {
   questions: Question[];
   createdAt: string;
 }
+
+// Appointment Booking types
+export interface WorkingSchedule {
+  day: string; // e.g., 'Monday', 'Tuesday'
+  startTime: string; // e.g., '09:00'
+  endTime: string; // e.g., '17:00'
+}
+
+export interface Staff {
+  id: number;
+  name: string;
+  maxCustomersPerDay: number;
+  schedule: WorkingSchedule[];
+}
+
+export interface Service {
+  id: number;
+  name: string;
+  price: number;
+  duration: number; // in minutes
+}
+
+export type BookingStatus = 'Chờ duyệt' | 'Xác nhận' | 'Hoàn thành' | 'Hủy';
+
+export interface Booking {
+  id: string;
+  customerName: string;
+  phone: string;
+  serviceId: number;
+  staffId: number;
+  date: string; // YYYY-MM-DD
+  time: string; // HH:MM
+  status: BookingStatus;
+  createdAt: string;
+}
+
+export interface Review {
+  id: number;
+  bookingId: string;
+  rating: number; // 1-5
+  comment: string;
+  staffReply?: string;
+}

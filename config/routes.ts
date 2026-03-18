@@ -100,6 +100,44 @@
 		icon: 'ShoppingCartOutlined',
 		component: './Orders',
 	},
+	// appointment booking menu group
+	{
+		name: 'Đặt lịch hẹn',
+		path: '/appointment-booking',
+		icon: 'CalendarOutlined',
+		routes: [
+			{
+				path: '/appointment-booking/staff',
+				name: 'Quản lý nhân viên',
+				component: './AppointmentBooking/StaffManagement',
+			},
+			{
+				path: '/appointment-booking/services',
+				name: 'Quản lý dịch vụ',
+				component: './AppointmentBooking/ServiceManagement',
+			},
+			{
+				path: '/appointment-booking/book',
+				name: 'Đặt lịch hẹn',
+				component: './AppointmentBooking/Booking',
+			},
+			{
+				path: '/appointment-booking/manage',
+				name: 'Quản lý lịch hẹn',
+				component: './AppointmentBooking/BookingManagement',
+			},
+			{
+				path: '/appointment-booking/reviews',
+				name: 'Đánh giá',
+				component: './AppointmentBooking/Reviews',
+			},
+			{
+				path: '/appointment-booking/reports',
+				name: 'Thống kê',
+				component: './AppointmentBooking/Reports',
+			},
+		],
+	},
 
 	// DANH MUC HE THONG
 	// {

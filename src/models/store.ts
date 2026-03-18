@@ -8,6 +8,10 @@ import {
   Question,
   ExamStructure,
   Exam,
+  Staff,
+  Service,
+  Booking,
+  Review,
 } from '@/types';
 
 const initProducts: Product[] = [
@@ -27,6 +31,44 @@ const initSubjects: Subject[] = [];
 const initQuestions: Question[] = [];
 const initExamStructures: ExamStructure[] = [];
 const initExams: Exam[] = [];
+
+// appointment booking initial values
+const initStaff: Staff[] = [
+  {
+    id: 1,
+    name: 'Nguyễn Văn A',
+    maxCustomersPerDay: 5,
+    schedule: [
+      { day: 'Monday', startTime: '09:00', endTime: '17:00' },
+      { day: 'Tuesday', startTime: '09:00', endTime: '17:00' },
+      { day: 'Wednesday', startTime: '09:00', endTime: '17:00' },
+      { day: 'Thursday', startTime: '09:00', endTime: '17:00' },
+      { day: 'Friday', startTime: '09:00', endTime: '17:00' },
+    ],
+  },
+  {
+    id: 2,
+    name: 'Trần Thị B',
+    maxCustomersPerDay: 4,
+    schedule: [
+      { day: 'Tuesday', startTime: '10:00', endTime: '18:00' },
+      { day: 'Wednesday', startTime: '10:00', endTime: '18:00' },
+      { day: 'Thursday', startTime: '10:00', endTime: '18:00' },
+      { day: 'Friday', startTime: '10:00', endTime: '18:00' },
+      { day: 'Saturday', startTime: '10:00', endTime: '18:00' },
+    ],
+  },
+];
+
+const initServices: Service[] = [
+  { id: 1, name: 'Cắt tóc', price: 50000, duration: 30 },
+  { id: 2, name: 'Spa mặt', price: 200000, duration: 60 },
+  { id: 3, name: 'Khám bệnh', price: 150000, duration: 45 },
+  { id: 4, name: 'Sửa chữa điện thoại', price: 100000, duration: 90 },
+];
+
+const initBookings: Booking[] = [];
+const initReviews: Review[] = [];
 
 export default function useStore() {
   const [products, setProducts] = useState<Product[]>(
@@ -54,6 +96,20 @@ export default function useStore() {
     () => getStorage('exams', initExams)
   );
 
+  // appointment booking state
+  const [staff, setStaff] = useState<Staff[]>(
+    () => getStorage('staff', initStaff)
+  );
+  const [services, setServices] = useState<Service[]>(
+    () => getStorage('services', initServices)
+  );
+  const [bookings, setBookings] = useState<Booking[]>(
+    () => getStorage('bookings', initBookings)
+  );
+  const [reviews, setReviews] = useState<Review[]>(
+    () => getStorage('reviews', initReviews)
+  );
+
   useEffect(() => setStorage('products', products), [products]);
   useEffect(() => setStorage('orders', orders), [orders]);
 
@@ -63,6 +119,12 @@ export default function useStore() {
   useEffect(() => setStorage('questions', questions), [questions]);
   useEffect(() => setStorage('examStructures', examStructures), [examStructures]);
   useEffect(() => setStorage('exams', exams), [exams]);
+
+  // appointment booking effects
+  useEffect(() => setStorage('staff', staff), [staff]);
+  useEffect(() => setStorage('services', services), [services]);
+  useEffect(() => setStorage('bookings', bookings), [bookings]);
+  useEffect(() => setStorage('reviews', reviews), [reviews]);
 
   return {
     products,
@@ -79,5 +141,13 @@ export default function useStore() {
     setExamStructures,
     exams,
     setExams,
+    staff,
+    setStaff,
+    services,
+    setServices,
+    bookings,
+    setBookings,
+    reviews,
+    setReviews,
   };
 }
