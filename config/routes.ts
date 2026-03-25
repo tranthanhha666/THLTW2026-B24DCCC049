@@ -43,6 +43,28 @@
 		component: './TodoList',
 	},
 
+	// VĂN BẰNG - GRADUATION CERTIFICATE
+	{
+		path: '/vanban',
+		name: 'Quản lý Văn bằng',
+		icon: 'FileTextOutlined',
+		access: 'admin',
+		routes: [
+			{
+				path: '/vanban/admin',
+				name: 'Quản lý & Cấu hình',
+				component: './VanBan/Admin',
+			},
+		],
+	},
+	{
+		path: '/vanban/search',
+		name: 'Tra cứu Văn bằng',
+		component: './VanBan/Search',
+		layout: false,
+		hideInMenu: true,
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
