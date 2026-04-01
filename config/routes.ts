@@ -57,6 +57,35 @@
 	// 	],
 	// },
 
+	// CLUB MANAGEMENT SYSTEM
+	{
+		name: 'CLB',
+		path: '/club',
+		icon: 'TeamOutlined',
+		routes: [
+			{
+				name: 'Danh sách CLB',
+				path: 'list',
+				component: './Club',
+			},
+			{
+				name: 'Đơn đăng ký',
+				path: 'registration',
+				component: './Registration',
+			},
+			{
+				name: 'Quản lý thành viên',
+				path: 'member',
+				component: './Member',
+			},
+			{
+				name: 'Báo cáo & Thống kê',
+				path: 'statistics',
+				component: './Statistics',
+			},
+		],
+	},
+
 	{
 		path: '/notification',
 		routes: [
