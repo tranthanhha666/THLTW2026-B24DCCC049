@@ -57,6 +57,40 @@
 	// 	],
 	// },
 
+	// TRAVEL PLANNING SYSTEM
+	{
+		name: 'Du lịch',
+		path: '/travel',
+		icon: 'GlobalOutlined',
+		routes: [
+			{
+				name: 'Khám phá',
+				path: 'explore',
+				component: './Travel/Home',
+			},
+			{
+				name: 'Tạo lịch trình',
+				path: 'itinerary',
+				component: './Travel/Itinerary',
+			},
+			{
+				name: 'Quản lý ngân sách',
+				path: 'budget',
+				component: './Travel/Budget',
+			},
+			{
+				name: 'Quản lý điểm đến (Admin)',
+				path: 'destination-admin',
+				component: './Travel/Destination',
+			},
+			{
+				name: 'Thống kê (Admin)',
+				path: 'statistics',
+				component: './Travel/Statistics',
+			},
+		],
+	},
+
 	// CLUB MANAGEMENT SYSTEM
 	{
 		name: 'CLB',
