@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/order-management',
+		name: 'Order Management',
+		icon: 'ShoppingCartOutlined',
+		component: './QuanLyDonHang',
+	},
 
 	// DANH MUC HE THONG
 	// {
