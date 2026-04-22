@@ -1,0 +1,168 @@
+.markdownWrapper {
+  line-height: 1.8;
+  word-wrap: break-word;
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .h1 {
+    font-size: 2em;
+    border-bottom: 1px solid #eaecef;
+    padding-bottom: 0.3em;
+  }
+
+  .h2 {
+    font-size: 1.5em;
+    border-bottom: 1px solid #eaecef;
+    padding-bottom: 0.3em;
+  }
+
+  .h3 {
+    font-size: 1.25em;
+  }
+
+  .h4 {
+    font-size: 1em;
+  }
+
+  .paragraph {
+    margin-bottom: 12px;
+  }
+
+  .ul,
+  .ol {
+    margin-bottom: 12px;
+    padding-left: 40px;
+  }
+
+  .li {
+    margin-bottom: 6px;
+  }
+
+  .blockquote {
+    margin: 0 0 12px 0;
+    padding: 0 12px;
+    border-left: 4px solid #d1d5da;
+    color: #6a737d;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  .pre {
+    background: #f6f8fa;
+    border: 1px solid #d1d5da;
+    border-radius: 6px;
+    padding: 16px;
+    overflow-x: auto;
+    margin-bottom: 12px;
+  }
+
+  .codeBlock {
+    background: #f6f8fa;
+    padding: 0;
+    font-size: 0.9em;
+    word-break: break-word;
+    white-space: pre-wrap;
+  }
+
+  .inlineCode {
+    background: #f3f3f3;
+    border-radius: 3px;
+    padding: 2px 6px;
+    font-size: 0.9em;
+    color: #d63384;
+  }
+
+  .link {
+    color: #0969da;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin: 12px 0;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+
+    th {
+      background: #f6f8fa;
+      font-weight: 600;
+      text-align: left;
+      padding: 12px;
+      border: 1px solid #d1d5da;
+    }
+
+    td {
+      padding: 12px;
+      border: 1px solid #d1d5da;
+    }
+
+    tr:nth-child(2n) {
+      background: #f6f8fa;
+    }
+  }
+
+  .th {
+    background: #f6f8fa;
+    font-weight: 600;
+    text-align: left;
+    padding: 12px;
+    border: 1px solid #d1d5da;
+  }
+
+  .td {
+    padding: 12px;
+    border: 1px solid #d1d5da;
+  }
+}
+
+:global {
+  .hljs {
+    background: #282c34 !important;
+    color: #abb2bf !important;
+
+    .hljs-attr,
+    .hljs-attribute {
+      color: #e06c75;
+    }
+
+    .hljs-literal,
+    .hljs-number {
+      color: #d19a66;
+    }
+
+    .hljs-string {
+      color: #98c379;
+    }
+
+    .hljs-title,
+    .hljs-section {
+      color: #61afef;
+    }
+
+    .hljs-keyword {
+      color: #c678dd;
+    }
+  }
+}

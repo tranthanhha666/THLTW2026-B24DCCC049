@@ -43,6 +43,49 @@
 		component: './TodoList',
 	},
 
+	// BLOG SECTION
+	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'FileTextOutlined',
+		routes: [
+			{
+				path: '/blog',
+				exact: true,
+				name: 'Blog Posts',
+				component: './Blog',
+			},
+			{
+				path: '/blog/:id',
+				exact: true,
+				name: 'Post Detail',
+				component: './Blog/Detail',
+				hideInMenu: true,
+			},
+			{
+				path: '/blog-about',
+				exact: true,
+				name: 'About',
+				component: './Blog/About',
+				hideInMenu: false,
+			},
+			{
+				path: '/blog-manage',
+				exact: true,
+				name: 'Manage Posts',
+				component: './Blog/Manage',
+				hideInMenu: false,
+			},
+			{
+				path: '/blog-tag-manage',
+				exact: true,
+				name: 'Manage Tags',
+				component: './Blog/TagManage',
+				hideInMenu: false,
+			},
+		],
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
