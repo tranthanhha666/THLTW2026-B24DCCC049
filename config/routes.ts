@@ -16,8 +16,6 @@
 		],
 	},
 
-	///////////////////////////////////
-	// DEFAULT MENU
 	{
 		path: '/dashboard',
 		name: 'Dashboard',
@@ -42,8 +40,38 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
-
-	// DANH MUC HE THONG
+	{
+		name: 'Fitness',
+		path: '/fitness',
+		icon: 'HeartOutlined',
+		routes: [
+			{
+				path: '/fitness/dashboard',
+				name: 'Dashboard',
+				component: './Fitness/Dashboard',
+			},
+			{
+				path: '/fitness/workout-diary',
+				name: 'Workout Diary',
+				component: './Fitness/WorkoutDiary',
+			},
+			{
+				path: '/fitness/health-metrics',
+				name: 'Health Metrics',
+				component: './Fitness/HealthMetrics',
+			},
+			{
+				path: '/fitness/goals',
+				name: 'Goals',
+				component: './Fitness/GoalManagement',
+			},
+			{
+				path: '/fitness/exercises',
+				name: 'Exercises',
+				component: './Fitness/ExerciseLibrary',
+			},
+		],
+	},
 	// {
 	// 	name: 'DanhMuc',
 	// 	path: '/danh-muc',

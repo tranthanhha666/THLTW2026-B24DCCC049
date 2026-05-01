@@ -8,4 +8,10 @@ export default {
 
 	'menu.DanhMuc': 'Danh mục',
 	'menu.DanhMuc.ChucVu': 'Chức vụ',
+	'menu.Fitness': 'Thể dục & Sức khỏe',
+	'menu.Fitness.Dashboard': 'Bảng điều khiển',
+	'menu.Fitness.WorkoutDiary': 'Nhật ký tập luyện',
+	'menu.Fitness.HealthMetrics': 'Nhật ký chỉ số sức khỏe',
+	'menu.Fitness.Goals': 'Quản lý mục tiêu',
+	'menu.Fitness.Exercises': 'Thư viện bài tập',
 };

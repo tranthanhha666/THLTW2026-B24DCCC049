@@ -1,0 +1,100 @@
+.exerciseLibraryContainer {
+  padding: 24px;
+
+  .exerciseCard {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .cardHeader {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 12px;
+
+      h3 {
+        margin: 0;
+        font-size: 16px;
+        color: #333;
+        flex: 1;
+      }
+
+      .actions {
+        display: flex;
+        gap: 4px;
+      }
+    }
+
+    .cardBody {
+      margin-bottom: 12px;
+
+      .difficulty {
+        margin-bottom: 8px;
+      }
+
+      .muscleGroups {
+        margin-bottom: 8px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .description {
+        margin: 8px 0;
+        color: #666;
+        font-size: 12px;
+        line-height: 1.5;
+      }
+
+      .calories {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px;
+        background-color: #fafafa;
+        border-radius: 4px;
+
+        .label {
+          font-size: 12px;
+          color: #999;
+        }
+
+        .value {
+          font-weight: 600;
+          color: #ff7a45;
+        }
+      }
+    }
+
+    .cardFooter {
+      border-top: 1px solid #f0f0f0;
+      padding-top: 8px;
+    }
+  }
+
+  .detailContent {
+    padding: 16px 0;
+
+    .section {
+      margin-bottom: 16px;
+
+      .label {
+        display: block;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 8px;
+      }
+
+      p {
+        margin: 0;
+        color: #666;
+        line-height: 1.6;
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+.dashboardContainer {
+  padding: 24px;
+
+  .spinContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+  }
+
+  .statsRow {
+    margin-bottom: 24px;
+
+    .statCard {
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      transition: all 0.3s ease;
+
+      &:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+  .chartsRow {
+    margin-bottom: 24px;
+
+    .chartCard {
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+      :global(.ant-card-head) {
+        border-bottom: 1px solid #f0f0f0;
+      }
+    }
+  }
+
+  .timelineRow {
+    .timelineCard {
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+      .timelineDate {
+        font-weight: 600;
+        color: #1890ff;
+      }
+
+      .timelineContent {
+        p {
+          margin: 4px 0;
+          color: #666;
+
+          strong {
+            color: #333;
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+}
