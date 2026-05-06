@@ -64,6 +64,7 @@ const MarkdownRenderer: React.FC<MarkdownRendererProps> = ({ content }) => {
   if (!ReactMarkdown) {
     return <SimpleMarkdownRenderer content={memoizedContent} />;
   }
+  return (
     <div className={styles.markdownWrapper}>
       <ReactMarkdown
         remarkPlugins={remarkGfm ? [remarkGfm] : []}

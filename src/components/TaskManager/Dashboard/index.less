@@ -1,0 +1,96 @@
+.dashboard {
+  padding: 24px;
+
+  h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.85);
+  }
+}
+
+.statCard {
+  height: 100%;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+  }
+}
+
+.rateCard,
+.breakdownCard {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+}
+
+.rateCircle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+}
+
+.rateValue {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1890ff;
+  line-height: 1;
+}
+
+.rateLabel {
+  margin-top: 12px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.breakdownItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #fafafa;
+  border-radius: 6px;
+}
+
+.statusTodo,
+.statusInProgress,
+.statusDone {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.statusTodo {
+  background-color: #e6e6e6;
+  color: #595959;
+}
+
+.statusInProgress {
+  background-color: #fff7e6;
+  color: #d48806;
+}
+
+.statusDone {
+  background-color: #f6ffed;
+  color: #52c41a;
+}
+
+.count {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1890ff;
+}

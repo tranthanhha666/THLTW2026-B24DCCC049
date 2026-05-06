@@ -100,6 +100,33 @@
 	// 	],
 	// },
 
+	// TASK MANAGER SECTION
+	{
+		path: '/task-manager',
+		name: 'Task Manager',
+		icon: 'CheckSquareOutlined',
+		routes: [
+			{
+				path: '/task-manager',
+				exact: true,
+				name: 'Dashboard',
+				component: './TaskManager/Dashboard',
+			},
+			{
+				path: '/task-manager/kanban',
+				exact: true,
+				name: 'Kanban Board',
+				component: './TaskManager/Kanban',
+			},
+			{
+				path: '/task-manager/tasks',
+				exact: true,
+				name: 'Task List',
+				component: './TaskManager/TaskList',
+			},
+		],
+	},
+
 	{
 		path: '/notification',
 		routes: [

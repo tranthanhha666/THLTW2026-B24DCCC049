@@ -11,7 +11,7 @@ import {
   Modal,
   Form,
   message,
-  Tag,
+  Tag as AntTag,
   Spin,
 } from 'antd';
 import {
@@ -140,7 +140,7 @@ const BlogManage: React.FC = () => {
       render: (status: string) => {
         const color = status === 'published' ? 'green' : 'orange';
         const label = status === 'published' ? 'Published' : 'Draft';
-        return <Tag color={color}>{label}</Tag>;
+        return <AntTag color={color}>{label}</AntTag>;
       },
       width: 100,
     },
@@ -151,7 +151,7 @@ const BlogManage: React.FC = () => {
       render: (tags: Tag[]) => (
         <Space size="small" wrap>
           {tags.map((tag) => (
-            <Tag key={tag.id}>{tag.name}</Tag>
+            <AntTag key={tag.id}>{tag.name}</AntTag>
           ))}
         </Space>
       ),
